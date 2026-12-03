@@ -7,4 +7,4 @@ metadata:
 spec:
   contextRef:
     name: portal
-  displayName: Conflict Corp
+  displayName: Conflict Corp (GitOps)
