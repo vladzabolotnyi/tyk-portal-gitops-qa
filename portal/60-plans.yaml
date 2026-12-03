@@ -11,10 +11,10 @@ spec:
   description: GitOps plan
   autoApproveAccessRequests: true
   rateLimit:
-    rate: 100
+    rate: 250
     per: 60
   quota:
-    max: 10000
+    max: 20000
     renewalRate: 3600
   accessRequestQuota:
     unlimited: true
