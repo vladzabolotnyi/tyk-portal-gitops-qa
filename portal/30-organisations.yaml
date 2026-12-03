@@ -5,7 +5,7 @@ metadata:
 spec:
   contextRef:
     name: portal
-  displayName: Acme Corp Renamed
+  displayName: Acme Corp Renamed another time
 ---
 # A handmade organisation already sits at this CR's custom id, named
 # "Takeover Org (handmade name)". The operator takes it over and renames it.
