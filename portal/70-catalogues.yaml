@@ -30,6 +30,5 @@ spec:
   audience:
     organisationRefs:
       - name: acme
-      - name: takeover-org
     teamRefs:
       - name: acme-blue
